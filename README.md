@@ -2,8 +2,8 @@
 * Öğrenci Adı Soyadı:** MEHMET ESAT KAYA
 * Öğrenci Numarası:** 260411901
 * Seçilen Senaryo:** Senaryo B
-* ## 1. Problem Tanımı ve Süreç
--Sistem süreci:  Sistem bir öğrencinin Vize ve Final notlarını vizenin %40 ını finalinde %60 ını alarak topluyor ardından elde edilen notu ve o notun Harf Notu karşılığını söylüyor
+## 1. Problem Tanımı ve Süreç
+- Sistem süreci:  Sistem bir öğrencinin Vize ve Final notlarını vizenin %40 ını finalinde %60 ını alarak topluyor ardından elde edilen notu ve o notun Harf Notu karşılığını söylüyor
 
 - Girdi: sisteme Vize bölümüne Vize notunuzu Final bölümüne Final notunuzu giriyorsunuz
 
